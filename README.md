@@ -5,9 +5,6 @@ A pixel-inspired front-end clone of the YouTube homepage, built from scratch usi
 ## 🚀 Live Demo
 [View Live Demo](https://youtube-frontend-project-p7ww.vercel.app)
 
-## 📸 Preview
-![YouTube Clone Screenshot](screenshots/preview.png)
-
 ## 🛠️ Built With
 - **HTML5** — semantic structure
 - **CSS3** — Flexbox & CSS Grid for layout
